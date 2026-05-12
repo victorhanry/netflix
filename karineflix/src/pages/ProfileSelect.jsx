@@ -6,7 +6,7 @@ import img2 from "../assets/img/icon2.jpeg";
 function ProfileSelect () {
     return (
         <div className="profile-screen">
-            <h1 className="logo">KarineFlix</h1>
+            <h1 className="logo logo-top-left">NetFlix</h1>
 
             <h2>Quem está assistindo?</h2>
             <div className="profile-cards">
@@ -21,6 +21,8 @@ function ProfileSelect () {
                 />
 
             </div>
+
+            <button className="manage-profiles-btn">Gerenciar perfis</button>
 
         </div>
     );
